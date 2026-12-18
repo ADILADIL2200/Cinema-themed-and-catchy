@@ -1,0 +1,6 @@
+{
+  "name": "Lumière Cinema",
+  "description": "Full-stack cinema ticket booking portfolio demo with 10-minute transactional seat holds, HMAC-signed QR tickets, PDF receipts, Stripe test-mode checkout, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
